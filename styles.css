@@ -130,7 +130,7 @@ button, select { font: inherit; color: inherit; }
 .run__f { margin: 0; min-width: 0; }
 .run__f img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--surface); }
 .run__f figcaption { flex-direction: column; gap: 0; }
-.run__f--lift figcaption { flex-direction: row; }
+.run__f--lift figcaption { flex-direction: row; padding-right: 16px; }
 .run__f figcaption { display: flex; justify-content: space-between; gap: 12px; font-size: var(--step-small); padding-top: 8px; }
 .run__f figcaption span:first-child { font-family: var(--display); }
 
