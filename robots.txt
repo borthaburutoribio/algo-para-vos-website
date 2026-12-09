@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /assets/raw/
+Disallow: /_build/
+
+Sitemap: https://borthaburutoribio.github.io/algo-para-vos-website/sitemap.xml
