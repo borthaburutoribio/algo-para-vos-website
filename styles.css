@@ -90,6 +90,7 @@ button, select { font: inherit; color: inherit; }
 .hoy__modos button:hover, .bolsa__para button:hover { background: var(--pink); }
 .hoy__modos button[aria-checked="true"], .bolsa__para button[aria-checked="true"] { background: var(--wine); color: #fff; }
 .hoy__capas { min-width: 0; display: grid; gap: 34px; }
+.capa { min-width: 0; }
 .capa h3 { font-size: var(--step-m); margin-bottom: 4px; }
 .capa > p { font-size: var(--step-small); color: var(--muted); margin-bottom: 14px; }
 .capa__row { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; scrollbar-width: thin; }
